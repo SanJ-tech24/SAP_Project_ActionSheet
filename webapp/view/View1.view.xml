@@ -1,0 +1,41 @@
+<mvc:View controllerName="app.projactionsheet.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+    <Page>
+    <VBox >
+    <Button
+        id="actionButton"
+        text="Action Button"
+        class="sapUiSmallMargin"
+        press=".onButtonPress"
+        ariaHasPopup="Menu"/>
+
+        <Table items="{/requests}">
+        <columns>
+            <Column><Text text="Name"/></Column>
+            <Column><Text text="Type"/></Column>
+            <Column><Text text="Status"/></Column>
+        </columns>
+
+        <items>
+            <ColumnListItem type="Active" press=".onItemPress">
+                <cells>
+                    <Text text="{name}"/>
+                    <Text text="{type}"/>
+                    <Text text="{status}"/>
+                </cells>
+            </ColumnListItem>
+        </items>
+        </Table>
+    </VBox>
+    <dependents>
+        <core:Fragment
+        fragmentName="app.projactionsheet.view.actionSheet"
+        type="XML"/>
+    </dependents>
+    </Page>
+</mvc:View>
+
+
+

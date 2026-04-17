@@ -1,0 +1,15 @@
+<ActionSheet
+    id="actionSheet"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    title="Choose Your Action"
+    placement="Bottom">
+
+    <buttons>
+        <Button text="Approve" icon="sap-icon://accept" press=".onAccept"/>
+        <Button text="Reject" icon="sap-icon://decline" press=".onReject"/>
+        <Button text="Email" icon="sap-icon://email" press=".onEmail"/>
+        <Button text="Forward" icon="sap-icon://forward" press=".onForward"/>
+        <Button text="Delete" icon="sap-icon://delete" press=".onDelete"/>
+    </buttons>
+</ActionSheet>

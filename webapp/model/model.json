@@ -1,0 +1,64 @@
+{
+  "requests": [
+    {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "type": "Leave",
+      "status": "Pending"
+    },
+    {
+      "id": 2,
+      "name": "Priya Verma",
+      "type": "WFH",
+      "status": "Approved"
+    },
+    {
+      "id": 3,
+      "name": "Rohan Gupta",
+      "type": "Leave",
+      "status": "Rejected"
+    },
+    {
+      "id": 4,
+      "name": "Neha Patel",
+      "type": "Leave",
+      "status": "Pending"
+    },
+    {
+      "id": 5,
+      "name": "Vikram Singh",
+      "type": "WFH",
+      "status": "Approved"
+    },
+    {
+      "id": 6,
+      "name": "Ananya Iyer",
+      "type": "WFH",
+      "status": "Pending"
+    },
+    {
+      "id": 7,
+      "name": "Karan Malhotra",
+      "type": "Leave",
+      "status": "Approved"
+    },
+    {
+      "id": 8,
+      "name": "Meera Nair",
+      "type": "WFH",
+      "status": "Rejected"
+    },
+    {
+      "id": 9,
+      "name": "Siddharth Rao",
+      "type": "Leave",
+      "status": "Pending"
+    },
+    {
+      "id": 10,
+      "name": "Pooja Kulkarni",
+      "type": "Leave",
+      "status": "Approved"
+    }
+  ]
+}
